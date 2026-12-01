@@ -1,4 +1,10 @@
 def check_collision(x1, y1, w1, h1, x2, y2, w2, h2):
+    if (x1 + w1 > x2 or x2 ) and (y1 - h2 > y2 and y1 < y2 - h2):
+        return True
+    elif (x2 + w2 < x1 and x2 > x1 + w1) and (y2 - h2 > y1 and y2 < y1 - h1):
+        return True
+    else:
+        return False
     """
     Checks if two rectangles are colliding (overlapping).
     
