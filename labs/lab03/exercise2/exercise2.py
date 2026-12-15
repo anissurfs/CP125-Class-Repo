@@ -6,8 +6,10 @@ def find_station(stations, station_name):
     return -1
 
 def count_stops (stations, start_station, end_station):
-    start = find_station(stations, start_station)
-    end = find_station(stations, end_station)
+    start = find_station(stations, start_station) #call
+    end = find_station(stations, end_station) #call
     if start == -1 or end == -1:
         return -1
     return (end - start)
+
+
